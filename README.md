@@ -29,3 +29,37 @@ int main(void) {
     return 0;
 }
 ```
+
+#### 2) mathlibs/libpower
+THE libpower LIBRARY CURRENTLY SUPPORTS ONLY NON-NEGATIVE EXPOSANTS!!
+
+SUPPORT FOR NEGATIVE EXPOSANTS WILL BE ADDED IN THE FUTURE
+
+Example of use:
+```c
+
+#include <stdio.h>
+#include "libpower.h"
+
+int main(void) {
+
+    int zaklad;
+    int mocnitel;
+    int vysledek;
+
+    printf("TMK SDK - libpower demonstration\n");
+    printf("---------------------------------\n");
+
+    printf("Enter base: ");
+    scanf("%d", &zaklad);
+
+    printf("Enter exponent: ");
+    scanf("%d", &mocnitel);
+
+    vysledek = CalcPower(zaklad, mocnitel);
+
+    printf("\nResult: %d\n", vysledek);
+
+    return 0;
+}
+```
